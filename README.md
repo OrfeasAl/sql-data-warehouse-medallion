@@ -36,5 +36,10 @@ Develop SQL-based analytics to deliver insights into:
 
 ---
 
+## Acknowledgments
+This project is based on the SQL Data Warehouse tutorial by **Data With Baraa**.
+
+---
+
 ## License
 This project is licensed under the MIT License. You are free to use, modify, and share this project.
